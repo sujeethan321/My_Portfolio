@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#d9e3d3"/>
+  <path d="M0 0h496L0 800Z" fill="#18594d"/>
+  <circle cx="824" cy="387" r="246" fill="#f6c3a5"/>
+  <circle cx="824" cy="387" r="196" fill="#f7f4ec"/>
+  <path d="M715 419c73-16 94-125 58-190 76 29 111 101 93 164-12 41-48 61-89 70l68 79-32 26-112-124 14-25Z" fill="#192522"/>
+  <path d="M802 438c-43 24-81 67-103 129h220c-15-60-52-108-117-129Z" fill="#18594d"/>
+  <path d="M788 229c20-31 63-35 88-10" fill="none" stroke="#192522" stroke-width="12" stroke-linecap="round"/>
+  <text x="86" y="314" fill="#f7f4ec" font-family="Arial,sans-serif" font-size="22" letter-spacing="7">R&amp;R DANCE ACADEMY</text>
+  <text x="86" y="401" fill="#f7f4ec" font-family="Arial,sans-serif" font-size="67" font-weight="700">MOVE</text>
+  <text x="86" y="481" fill="#f6c3a5" font-family="Arial,sans-serif" font-size="67" font-weight="700">WITH</text>
+  <text x="86" y="561" fill="#f7f4ec" font-family="Arial,sans-serif" font-size="67" font-weight="700">PASSION.</text>
+  <path d="M87 606h244" stroke="#f6c3a5" stroke-width="5"/>
+</svg>
